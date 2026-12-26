@@ -2,8 +2,8 @@ name: Render portfolio keep-alive
 
 on:
   schedule:
-    # Hourly recovery if the container goes to sleep.
-    - cron: '3 * * * *'
+    # Leave five minutes of margin for scheduler delays.
+    - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch:
   push:
     branches: [main]
